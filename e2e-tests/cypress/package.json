@@ -78,7 +78,7 @@
     "timezones.json": "1.7.2",
     "typescript": "5.9.2",
     "typescript-eslint": "8.41.0",
-    "uuid": "11.1.0",
+    "uuid": "14.0.0",
     "yargs": "17.7.2"
   },
   "overrides": {

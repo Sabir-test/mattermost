@@ -41,7 +41,7 @@
     "@babel/runtime-corejs3": "^7.17.8",
     "@mattermost/compass-icons": "0.1.49",
     "classnames": "^2.3.1",
-    "lodash": "^4.17.21",
+    "lodash": "4.18.1",
     "react-intl": "*",
     "shallow-equals": "^1.0.0",
     "tippy.js": "^6.3.7"
